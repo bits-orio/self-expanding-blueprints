@@ -28,7 +28,7 @@ jobs:
     steps:
       # Tags are needed: the next step reads info.json at the release tag, and
       # a shallow checkout has none (the mod name came out empty).
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
